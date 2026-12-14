@@ -1,5 +1,7 @@
 # Hi, I'm Biruk Lopiso Adore 👋
 
+🌐 Portfolio: https://biruklopiso.github.io
+
 **Electrical engineer and Python developer.** I build software that runs real operations: web systems, data analysis, machine learning and robotics.
 Founder of **Icon Solutions** · based in Kazan, Russia.
 
